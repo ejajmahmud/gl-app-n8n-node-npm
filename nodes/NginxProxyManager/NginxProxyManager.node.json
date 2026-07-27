@@ -1,0 +1,20 @@
+{
+	"node": "n8n-nodes-base.NPM",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": [
+		"Miscellaneous"
+	],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://albertidavide.notion.site/Nginx-Proxy-Manager-NPM-25028bfdf30a8048811dd4f6e5011b89?source=copy_link"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://albertidavide.notion.site/Nginx-Proxy-Manager-NPM-25028bfdf30a8048811dd4f6e5011b89?source=copy_link"
+			}
+		]
+	}
+}

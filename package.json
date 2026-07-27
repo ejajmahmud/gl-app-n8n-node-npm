@@ -1,0 +1,50 @@
+{
+  "name": "@davide.alberti/n8n-nodes-npm",
+  "version": "0.1.2",
+  "description": "N8N integration for Nginx Proxy Manager (NPM)",
+  "keywords": [
+    "n8n-community-node-package"
+  ],
+  "license": "MIT",
+  "homepage": "",
+  "author": {
+    "name": "Davide Alberti",
+    "email": "albertidavide91@gmail.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://gitlab.com/worksheets/nodes/npm.git"
+  },
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc && gulp build:icons",
+    "dev": "tsc --watch",
+    "format": "prettier nodes credentials --write",
+    "lint": "eslint nodes credentials package.json",
+    "lintfix": "eslint nodes credentials package.json --fix",
+    "prepublishOnly": "npm run build && npm run lint -c .eslintrc.prepublish.js nodes credentials package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/NginxProxyManagerApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/NginxProxyManager/NginxProxyManager.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@typescript-eslint/parser": "~5.45",
+    "eslint-plugin-n8n-nodes-base": "^1.11.0",
+    "gulp": "^4.0.2",
+    "n8n-workflow": "^1.70.0",
+    "prettier": "^2.7.1",
+    "typescript": "~4.8.4"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
